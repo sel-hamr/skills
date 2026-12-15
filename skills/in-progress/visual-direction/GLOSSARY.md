@@ -24,6 +24,10 @@ _Avoid_: Persona, agent, surface type, style
 The kind of thing being designed (landing page, dashboard, store, docs, app). An input a **Role** reads, not a Role itself.
 _Avoid_: Role, page type
 
+**Named reference**:
+A site, brand, artist, or publication the user names in their prompt as a pointer to the look they want. Evidence for choosing a **Role**, not imagery the skill finds.
+_Avoid_: Reference, inspiration, moodboard image
+
 **Create Mode**:
 Producing a new **Visual Direction** from a loose idea.
 _Avoid_: Generate, new
