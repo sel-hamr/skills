@@ -17,8 +17,8 @@ The named patterns, colours, surfaces, and clichés a **Visual Direction** rules
 _Avoid_: Don'ts, anti-patterns
 
 **Role**:
-An expert lens (e.g. editorial art director, product UI designer) chosen from the user's prompt that shapes how a **Visual Direction** is written. One file per Role.
-_Avoid_: Persona, agent, surface type
+An expert lens (e.g. editorial art director, product UI designer) chosen from the user's prompt that shapes how a **Visual Direction** is written. One file per Role. A Role is named for a real-world craft discipline, never for a mood, a **Surface**, or an audience.
+_Avoid_: Persona, agent, surface type, style
 
 **Surface**:
 The kind of thing being designed (landing page, dashboard, store, docs, app). An input a **Role** reads, not a Role itself.
